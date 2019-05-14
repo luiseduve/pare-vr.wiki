@@ -7,4 +7,5 @@ Karolinska Institutet & Stockholm University, Sweden
 
 **By: Luis Quintero** | [https://luiseduve.github.io](https://luiseduve.github.io)
 
+![Technical Architecture](\docs\img\TechnicalArchitecture.png)
 
